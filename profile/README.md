@@ -27,4 +27,4 @@ Free samples of DepositPhotos AI training datasets, each with images and a `meta
 
 ---
 
-Explore multimodal datasets, technical documentation, and resources for AI/ML development. For custom dataset curation or enterprise licensing inquiries, contact the [DepositPhotos AI Sales Team](mailto:aidatasets@depositphotos.com).
+Explore multimodal datasets, technical documentation, and resources for AI/ML development. For custom dataset curation or enterprise licensing inquiries, contact the [DepositPhotos AI Sales Team](mailto:datasets@vista.com).
