@@ -24,6 +24,10 @@ Free samples of DepositPhotos AI training datasets, each with images and a `meta
 |---|---|---|---|---|
 | Traffic | Object detection, image classification | 243 images + metadata.csv | coming soon | [Depositphotos/traffic](https://huggingface.co/datasets/Depositphotos/traffic) |
 | Biometric | Image classification, object detection | 509 images + metadata.csv | coming soon | [Depositphotos/biometric](https://huggingface.co/datasets/Depositphotos/biometric) |
+| Car Images | Vehicle recognition, object detection, image captioning | 515 images + metadata.csv | [car-images-515-dataset-sample](https://github.com/depositphotos/car-images-515-dataset-sample) | [Depositphotos/car-images-515](https://huggingface.co/datasets/Depositphotos/car-images-515) |
+| Portrait & Full-Body | Person detection, pose estimation, image captioning | 1,100 images + metadata.csv | [face-full-body-multiview-dataset-sample](https://github.com/depositphotos/face-full-body-multiview-dataset-sample) | [Depositphotos/Portrait_n_Fullbody_images](https://huggingface.co/datasets/Depositphotos/Portrait_n_Fullbody_images) |
+| Interior Videos | Video classification, scene understanding | 96 videos + metadata.csv | [interior-videos-100-dataset-sample](https://github.com/depositphotos/interior-videos-100-dataset-sample) | [Depositphotos/100_interior_video_samples](https://huggingface.co/datasets/Depositphotos/100_interior_video_samples) |
+| Layered PSD Design Templates | Layout generation, layer-aware editing | 100 PSD templates + 100 PNG previews + metadata.csv | [layered-psd-design-templates-dataset-sample](https://github.com/depositphotos/layered-psd-design-templates-dataset-sample) | [Depositphotos/Layered_PSD_design_templates](https://huggingface.co/datasets/Depositphotos/Layered_PSD_design_templates) |
 
 ---
 
