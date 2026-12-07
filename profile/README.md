@@ -18,7 +18,7 @@ DepositPhotos provides commercially licensed AI training data, including multimo
 
 ## Dataset Samples
 
-Free samples of DepositPhotos AI training datasets, each with images and a `metadata.csv`, to evaluate data quality and format before licensing. Explore the full catalog of [DepositPhotos AI training data](https://depositphotos.com/ai-training-data.html).
+Free samples of DepositPhotos AI training datasets, each with sample files (images, videos, design templates or audio) and a `metadata.csv`, to evaluate data quality and format before licensing. Explore the full catalog of [DepositPhotos AI training data](https://depositphotos.com/ai-training-data.html).
 
 | Dataset | Task | Files | GitHub | Hugging Face |
 |---|---|---|---|---|
@@ -28,6 +28,8 @@ Free samples of DepositPhotos AI training datasets, each with images and a `meta
 | Portrait & Full-Body | Person detection, pose estimation, image captioning | 1,100 images + metadata.csv | [face-full-body-multiview-dataset-sample](https://github.com/depositphotos/face-full-body-multiview-dataset-sample) | [Depositphotos/Portrait_n_Fullbody_images](https://huggingface.co/datasets/Depositphotos/Portrait_n_Fullbody_images) |
 | Interior Videos | Video classification, scene understanding | 96 videos + metadata.csv | [interior-videos-100-dataset-sample](https://github.com/depositphotos/interior-videos-100-dataset-sample) | [Depositphotos/100_interior_video_samples](https://huggingface.co/datasets/Depositphotos/100_interior_video_samples) |
 | Layered PSD Design Templates | Layout generation, layer-aware editing | 100 PSD templates + 100 PNG previews + metadata.csv | [layered-psd-design-templates-dataset-sample](https://github.com/depositphotos/layered-psd-design-templates-dataset-sample) | [Depositphotos/Layered_PSD_design_templates](https://huggingface.co/datasets/Depositphotos/Layered_PSD_design_templates) |
+| Musical Instrument Sounds | Instrument recognition, audio classification, sound effect generation | 99 WAV files + metadata.csv | [instrumental-sounds-99-dataset-sample](https://github.com/depositphotos/instrumental-sounds-99-dataset-sample) | [Depositphotos/Audio_99_instrumental_sounds](https://huggingface.co/datasets/Depositphotos/Audio_99_instrumental_sounds) |
+| Ambient Sound Effects | Acoustic scene classification, audio captioning, text-to-audio | 100 WAV files + metadata.csv | [ambient-audio-100-dataset-sample](https://github.com/depositphotos/ambient-audio-100-dataset-sample) | [Depositphotos/Ambient_audio](https://huggingface.co/datasets/Depositphotos/Ambient_audio) |
 
 ---
 
